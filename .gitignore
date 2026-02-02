@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+weather-venv/
+.venv/
+
+# Logs / data
+*.csv
+*.log
+
+# Secrets
+*.env
+
+# OS / editor
+.DS_Store
+.vscode/
